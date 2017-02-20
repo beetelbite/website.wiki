@@ -1,0 +1,2 @@
+Welcome to the Beetel Bite wiki!
+BeetelBite.com is a tech blog that provides you with tech reviews, news, tips and tricks. You can be guaranteed that if there is anything new in tech it will be on https://beetelbite.com hope to see you there.
